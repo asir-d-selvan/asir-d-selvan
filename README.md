@@ -1,35 +1,39 @@
 # Hi, I'm Asir Durai Selvan 👋
 
-### Senior UI/UX Designer & UI Developer
+### Senior UI/UX Designer | Enterprise UX | FinTech | UI Development
 
-I design scalable digital products, enterprise experiences, and design systems that make complex workflows simpler.
+I design intuitive digital experiences for enterprise applications, financial platforms and complex business workflows.
 
-With 7.5+ years of experience, I work across UI/UX design, product design, responsive web experiences, design systems, and UI development.
+With **8 years of combined professional experience**, including **5+ years in UI/UX and web design-related roles**, I work across product design, responsive interfaces, design systems and front-end UI development.
 
 ---
 
 ## 🎨 What I Do
 
-- UI/UX & Product Design
-- Enterprise UX
-- Responsive & Mobile-First Design
-- Design Systems & Component Libraries
-- UI Development
+- UI/UX and Product Design
+- Enterprise Application Design
+- Dashboard and Data-Heavy Interface Design
+- Responsive Web and Mobile UI
+- User Flows, Wireframes and Prototypes
+- Design Systems and Component Libraries
 - Design-to-Development Collaboration
-- Accessibility & WCAG
 - Complex Workflow Design
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-**Design**
+**Design & Prototyping**
 
-Figma · Adobe XD · Photoshop · Illustrator · Zeplin
+Figma · Adobe XD · Adobe Photoshop · Adobe Illustrator · Zeplin · Miro · Wireframe.cc
 
 **Frontend & UI Development**
 
-HTML5 · CSS3 · Bootstrap · JavaScript · Tailwind CSS · Angular UI
+HTML5 · CSS3 · JavaScript · Bootstrap · Angular UI Integration · PHP (Basic Exposure)
+
+**AI-Assisted Design**
+
+Claude AI · Figma Make AI · ChatGPT · Gemini
 
 **Workflow & Collaboration**
 
@@ -39,64 +43,62 @@ Git · GitHub · Jira
 
 ## ⭐ Selected Work
 
-**Government & Enterprise**
-- U.P. Excise Department Systems
-- Tamil Nadu Public Distribution System (TNPDS)
-- UPPDS — Government E-Procurement Platform
-- Vanuatu National Citizen Database System
+### FinTech & Enterprise Applications
 
-**Product & Business Applications**
-- PrimeTrip — Travel & Bus Booking Platform
-- Co-Optex — E-commerce Platform
-- OASYS Portal — HRMS
-- OASYS POS — Point of Sale
+- **OASYS PAY** – FinTech and Digital Payments Platform (Ongoing Contribution)
+- **OASYS Employee Portal** – Enterprise HRMS
+- **OCX IVP Analytics Platform** – Enterprise Dashboards and Analytics
+- **U.P. Excise Department Systems** – Government Enterprise Applications
+- **UPPDS** – Government E-Procurement Platform
+- **Tamil Nadu Public Distribution System (TNPDS)** – e-Governance Platform
 
-**Design Systems**
-- OASYS Design System & Component Library
+### Product & Business Applications
+
+- **Co-optex** – Government E-Commerce Platform
+- **Infotex POS** – Point of Sale System
+- **PrimeTrip** – Travel and Bus Booking Application Concept
+
+### Design Systems
+
+- **OASYS Design System & Component Library** – Reusable UI Components and Design Patterns
 
 ---
 
 ## 💼 Professional Focus
 
-I turn complex business requirements into clear, scalable, and usable digital experiences.
+I translate complex business requirements into clear, consistent, scalable and usable digital experiences.
 
-My work sits at the intersection of:
+**My design and development workflow:**
 
-**UX Strategy → UI Design → Design Systems → UI Development**
+UX Requirements → User Flows → Wireframes → UI Design → Prototyping → Design Systems → UI Development Collaboration
 
 ---
 
-## 🌐 Portfolio & Links
+## 🌐 Portfolio & Professional Links
 
-🌐 **Portfolio:** [View my portfolio](https://asir-d-selvan.github.io/folio-2026/)
-
-💼 **LinkedIn:** [Asir Durai Selvan](https://www.linkedin.com/in/asirduraiselvan/)
-
-🎨 **Behance:** [Asir Durai Selvan](https://www.behance.net/asir-durai-selvan)
-
-💻 **GitHub:** [asir-d-selvan](https://github.com/asir-d-selvan)
+- 🌐 **Portfolio:** [View My Portfolio](https://asir-d-selvan.github.io/folio-2026/)
+- 💼 **LinkedIn:** [Asir Durai Selvan](https://www.linkedin.com/in/asirduraiselvan/)
+- 🎨 **Behance:** [Asir Durai Selvan](https://www.behance.net/asir-durai-selvan)
+- 💻 **GitHub:** [asir-d-selvan](https://github.com/asir-d-selvan)
 
 ---
 
 ## 🚀 Currently Focused On
 
-- Product Design
+- FinTech and Digital Product Design
 - Enterprise UX
-- Design Systems
-- UI Development
-- Angular UI Development
+- Design Systems and Component Libraries
 - Responsive Web Experiences
-- Accessibility
-- Scalable Interface Architecture
+- Complex Workflow Design
+- AI-Assisted Design Workflows
+- UI Development and Design Implementation
 
 ---
 
 ## 📫 Let's Connect
 
-Open to opportunities involving:
+Open to professional opportunities involving:
 
-**UI/UX Design · Product Design · Enterprise UX · Design Systems · UI Development**
+**UI/UX Design · Product Design · Enterprise UX · FinTech · Design Systems · UI Development**
 
----
-
-⭐ Thanks for visiting my profile.
+⭐ Thanks for visiting my profile!
